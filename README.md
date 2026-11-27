@@ -4,9 +4,15 @@ Bug reports and feature ideas for **File Commander**, a dual-pane file manager f
 
 - **Found a bug?** [Report an issue](../../issues/new?template=bug.yml) – or in the app: Help → Report issue (it fills in your app and Windows version).
 - **Have an idea?** [Suggest a feature](../../discussions/new?category=ideas) in Discussions. Upvote the ideas you'd like most: they help decide what comes next.
-- **No GitHub account?** Write to [walter.a.jablonowski+filecommander@gmail.com](mailto:walter.a.jablonowski+filecommander@gmail.com).
+- **No GitHub account?** [Send an e-mail](#no-github-account).
 
-Before you report, please search the [open issues](../../issues) and [ideas](../../discussions/categories/ideas): a thumbs-up on an existing one helps more than a duplicate.
+## No GitHub account?
+
+Send bug reports and ideas by e-mail to [walter.a.jablonowski+filecommander@gmail.com](mailto:walter.a.jablonowski+filecommander@gmail.com).
+
+## Before you report
+
+Please search the [open issues](../../issues) and [ideas](../../discussions/categories/ideas): a thumbs-up on an existing one helps more than a duplicate.
 
 ## A good bug report
 
