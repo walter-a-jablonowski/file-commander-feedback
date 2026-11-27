@@ -1,0 +1,39 @@
+name: Report an issue
+description: Something doesn't work as it should.
+labels: [ bug ]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please search the open issues first; a thumbs-up on an existing one helps too.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did and what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a folder with ...
+        2. Press ...
+        3. ...
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and Windows
+      description: Filled in when you open this form from the app (Help → Report issue); else Help → About → Copy info.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log or screenshots
+      description: If the app showed an error, attach `error.log` from `%APPDATA%\File Commander\` (drag the file here). Screenshots help too.

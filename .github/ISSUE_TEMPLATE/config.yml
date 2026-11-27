@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest a feature
+    url: https://github.com/walter-a-jablonowski/file-commander-feedback/discussions/new?category=ideas
+    about: Ideas go to Discussions, where others can upvote them.
+  - name: No GitHub account? Write an e-mail
+    url: mailto:walter.a.jablonowski+filecommander@gmail.com
+    about: Bug reports and ideas by e-mail are welcome too.
