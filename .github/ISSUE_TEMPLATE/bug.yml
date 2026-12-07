@@ -33,6 +33,12 @@ body:
     validations:
       required: true
   - type: textarea
+    id: diagnostics
+    attributes:
+      label: Last error and recent actions
+      description: Filled in when you open this form from the app. It contains no file names or paths; remove anything you don't want to share.
+      render: text
+  - type: textarea
     id: log
     attributes:
       label: Error log or screenshots
